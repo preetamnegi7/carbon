@@ -1,0 +1,40 @@
+export type Product = {
+  id: string;
+  name: string;
+  slug: string;
+  price: number;
+  compareAtPrice?: number;
+  category: string;
+  brand?: string;
+  images: string[];
+  description: string;
+  shippingInfo?: string;
+  sku?: string;
+  colorOptions?: string[];
+  materials?: string;
+  careInstructions?: string;
+  features?: string[];
+  seoTitle?: string;
+  seoDescription?: string;
+  seoKeywords?: string[];
+  ratingAvg?: number;
+  ratingCount?: number;
+  featured?: boolean;
+  active: boolean;
+};
+
+export type Machine = {
+  id: string;
+  name: string;
+  slug: string;
+  category: string;
+  shortDescription: string;
+  description: string;
+  image: string;
+  gallery?: string[];
+  featured?: boolean;
+  active: boolean;
+  seoTitle?: string;
+  seoDescription?: string;
+  seoKeywords?: string[];
+};
